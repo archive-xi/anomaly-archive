@@ -27,7 +27,7 @@ import AdminSettings from "./admin/AdminSettings";
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/anomaly-archive">
       <Routes>
         {/* PUBLIC WEBSITE */}
         <Route element={<MainLayout />}>
