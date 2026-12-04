@@ -7,7 +7,7 @@ import {
 } from "firebase/firestore";
 
 import { db } from "../services/firebase";
-import "./Members.css";
+import "./members.css";
 
 function Members() {
   const [members, setMembers] = useState([]);
